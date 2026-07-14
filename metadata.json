@@ -1,0 +1,6 @@
+{
+  "name": "Personal Study Tracker",
+  "description": "A study tracker portal to manage subjects, set targets, log study sessions, and track weekly goals and streaks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
